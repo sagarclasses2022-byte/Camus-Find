@@ -1,0 +1,59 @@
+@media (max-width:1050px) {
+  nav a {padding:9px}
+  #categories {grid-template-columns:repeat(5,1fr)}
+  #filters {grid-template-columns:repeat(4,minmax(0,1fr))}
+  #filters label:first-child {grid-column:1/-1}
+  .grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px) {
+  .bar {gap:12px;min-height:66px}
+  .user {margin-left:auto}
+  #menu {display:inline-flex!important;padding:10px}
+  nav {display:none;position:absolute;top:100%;left:0;right:0;background:white;box-shadow:0 12px 15px #12255314;padding:10px 4%}
+  nav.open {display:grid}
+  nav a {padding:12px}
+  .hero {padding:30px 4%}
+  .hero p {font-size:15px}
+  .hero .actions {gap:8px}
+  .hero .btn {font-size:13px;padding-inline:12px}
+  .hero h1 span {display:block}
+  #categories {grid-template-columns:repeat(3,1fr)}
+  .tile {min-height:78px;gap:6px}
+}
+@media (max-width:700px) {
+  :root {--gap:16px;--radius:15px}
+  main {padding-top:18px}
+  h1 {font-size:28px}
+  h2 {font-size:20px;margin-top:24px}
+  .brand {font-size:19px}
+  .brand [data-icon] {width:32px;height:32px;margin-right:6px}
+  .user {font-size:11px;padding:6px 9px;gap:4px}
+  .user svg {width:14px}
+  .bar {gap:8px}
+  .hero {padding:24px 5%;border-radius:18px}
+  .hero>div {width:100%}
+  .hero img {width:32%;right:0;top:8px;height:105px}
+  .hero h1 {font-size:clamp(23px,6.7vw,32px);margin-bottom:15px}
+  .hero p {font-size:14px;max-width:75%}
+  .search {padding:4px 4px 4px 10px;gap:7px;margin:17px 0 12px}
+  .search input {font-size:13px}
+  .search button {padding:8px 13px;min-height:40px}
+  .hero .btn {flex:1;padding:9px 2px;font-size:12px;gap:4px}
+  .hero .btn svg {width:15px}
+  .stats {padding:14px 0;margin-top:14px}
+  .stats>div {text-align:center;flex-direction:column;gap:4px;font-size:12px}
+  .stats span {width:34px;height:34px;border-radius:10px}
+  .stats svg {width:20px;height:20px}
+  .stats strong {font-size:21px}
+  #categories {gap:7px}
+  .tile {font-size:12px}
+  .grid,#report {grid-template-columns:minmax(0,1fr)}
+  .editor {padding:18px}
+  #filters {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  #filters select {font-size:13px;padding-inline:6px}
+  .card>img {height:clamp(175px,52vw,255px)}
+  .content .actions>* {font-size:13px}
+}
+@media (prefers-reduced-motion:reduce) {
+  * {transition:none!important}
+}

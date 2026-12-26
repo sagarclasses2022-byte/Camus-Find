@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus lost &amp; found | CampusFind</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><span data-icon="logo"></span>Campus<span>Find</span></a>
+      <nav id="nav" aria-label="Main">
+        <a data-link="home" href="index.html">Home</a>
+        <a data-link="browse" href="browse.html">Browse</a>
+        <a data-link="lost" href="report.html?type=lost">Report Lost</a>
+        <a data-link="found" href="report.html?type=found">Report Found</a>
+        <a data-link="mine" href="my-reports.html">My Reports</a>
+      </nav>
+      <span class="user"><span data-icon="user"></span>Demo user</span>
+      <button class="plain" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation" data-icon="menu"></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Lost Something? <span>Find It Here.</span></h1>
+        <p>Search lost and found items across your campus.</p>
+        <form class="search" action="browse.html">
+          <label class="sr" for="q">Search reports</label>
+          <span data-icon="search"></span>
+          <input id="q" type="search" name="q" placeholder="Search campus items…">
+          <button>Search</button>
+        </form>
+        <div class="actions">
+          <a class="btn" href="report.html?type=lost"><span data-icon="search"></span>Report Lost Item</a>
+          <a class="btn purple" href="report.html?type=found"><span data-icon="plus"></span>Report Found Item</a>
+        </div>
+      </div>
+      <img src="assets/images/campus.svg" alt="">
+    </section>
+    <section class="stats panel" aria-label="Report statistics">
+      <div><span data-icon="box"></span><div><strong id="total"></strong>Total reported</div></div>
+      <div><span data-icon="check"></span><div><strong id="recovered"></strong>Recovered</div></div>
+      <div><span data-icon="clock"></span><div><strong id="active"></strong>Active</div></div>
+    </section>
+    <h2>Browse by category</h2>
+    <div id="categories"></div>
+    <div class="section-title">
+      <h2>Recent reports</h2>
+      <a href="browse.html">View all <span data-icon="arrow"></span></a>
+    </div>
+    <div class="grid" id="items"></div>
+  </main>
+  <dialog id="details" aria-labelledby="item-title"></dialog>
+  <dialog id="confirm" aria-labelledby="question">
+    <h2 id="question"></h2>
+    <p id="warning"></p>
+    <form method="dialog" class="actions">
+      <button class="outline" value="cancel" autofocus>Cancel</button>
+      <button id="proceed" value="ok">Confirm</button>
+    </form>
+  </dialog>
+  <div id="toast" role="alert"></div>
+  <script src="js/storage.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linejoin="round" stroke-linecap="round">
+<defs><filter id="blur" x="-60%" y="-100%" width="220%" height="300%"><feGaussianBlur stdDeviation="5"/></filter><linearGradient id="blue" x2=".85" y2="1"><stop stop-color="#769cff"/><stop offset=".62" stop-color="#284acf"/><stop offset="1" stop-color="#18288c"/></linearGradient><linearGradient id="ink" x2=".85" y2="1"><stop stop-color="#526181"/><stop offset=".62" stop-color="#222b43"/><stop offset="1" stop-color="#0e132a"/></linearGradient><linearGradient id="silver" x2=".85" y2="1"><stop stop-color="#fff"/><stop offset=".62" stop-color="#ccd9f4"/><stop offset="1" stop-color="#899bc8"/></linearGradient><linearGradient id="tan" x2=".85" y2="1"><stop stop-color="#edac65"/><stop offset=".62" stop-color="#b96530"/><stop offset="1" stop-color="#783317"/></linearGradient><linearGradient id="violet" x2=".85" y2="1"><stop stop-color="#bb98ff"/><stop offset=".62" stop-color="#8152ed"/><stop offset="1" stop-color="#5126ac"/></linearGradient><linearGradient id="mint" x2=".85" y2="1"><stop stop-color="#80dfcf"/><stop offset=".62" stop-color="#32af9a"/><stop offset="1" stop-color="#14675e"/></linearGradient></defs>
+<rect width="400" height="220" fill="#def4ef"/>
+  <ellipse cx="200" cy="189" rx="79" ry="7" fill="#233b66" opacity=".16" filter="url(#blur)"/>
+  <g transform="rotate(12 200 110)"><g fill="url(#silver)" stroke="#758bb4" stroke-width="2">
+<path id="key" fill-rule="evenodd" d="M165 78a28 28 0 1 1 32 26v76l-12 11-12-10v-16l10-7-10-7v-12l10-6-10-7v-22zM177 67a8 8 0 1 0 16 0 8 8 0 1 0-16 0"/>
+<use href="#key" transform="rotate(-35 202 52)"/></g>
+<rect x="206" y="58" width="56" height="94" rx="12" fill="url(#mint)" transform="rotate(36 206 58)"/>
+<circle cx="200" cy="45" r="28" fill="none" stroke="#657296" stroke-width="7"/></g>
+</svg>
